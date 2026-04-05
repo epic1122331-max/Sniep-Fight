@@ -1,0 +1,287 @@
+/* ===================================
+   ملف تغيير ألوان الموقع
+   Website Color Configuration
+   ===================================
+   
+   استخدم هذا الملف لتغيير ألوان الموقع بالكامل بسهولة
+   فقط قم بتعديل قيم الألوان أدناه وسيتغير الموقع تلقائياً
+   
+   ===================================
+*/
+
+:root {
+    /* ===================================
+       الألوان الأساسية - Primary Colors
+       ===================================
+       غير هذه الألوان لتغيير شكل الموقع بالكامل
+    */
+    
+    /* ثيم الأبيض والأسود والرصاصي (Monochrome) */
+    --primary-orange: #ffffff;          /* اللون الرئيسي - أبيض */
+    --dark-orange: #333333;             /* اللون الغامق - رمادي داكن جداً */
+    --light-orange: #e5e5e5;            /* اللون الفاتح - رمادي فاتح */
+    --accent-orange: #737373;           /* اللون التكميلي - رمادي متوسط */
+    
+    /* ===================================
+       ألوان الخلفية - Background Colors
+       ===================================
+    */
+    --black: #0a0a0a;                   /* الخلفية الرئيسية */
+    --dark-bg: #141414;                 /* خلفية غامقة */
+    --card-bg: #1a1a1a;                 /* خلفية الكروت */
+    --medium-gray: #2a2a2a;             /* رمادي متوسط */
+    --light-gray: #3a3a3a;              /* رمادي فاتح */
+    
+    /* ===================================
+       ألوان النصوص - Text Colors
+       ===================================
+    */
+    --white: #ffffff;                   /* النص الأبيض */
+    --off-white: #f5f5f5;              /* أبيض مكسور */
+    --text-gray: #b8b8b8;              /* نص رمادي */
+}
+
+/* ===================================
+   أمثلة على تركيبات ألوان جاهزة
+   Copy & Paste Color Schemes
+   ===================================
+*/
+
+/*
+   🔥 المخطط الحالي - البرتقالي (Orange)
+   --primary-orange: #ff6b35;
+   --dark-orange: #e85d2e;
+   --light-orange: #ff8456;
+   --accent-orange: #ff9770;
+*/
+
+/*
+   🔵 أزرق - Blue Theme
+   --primary-orange: #3b82f6;
+   --dark-orange: #2563eb;
+   --light-orange: #60a5fa;
+   --accent-orange: #93c5fd;
+*/
+
+/*
+   🟢 أخضر - Green Theme
+   --primary-orange: #10b981;
+   --dark-orange: #059669;
+   --light-orange: #34d399;
+   --accent-orange: #6ee7b7;
+*/
+
+/*
+   🟣 بنفسجي - Purple Theme
+   --primary-orange: #8b5cf6;
+   --dark-orange: #7c3aed;
+   --light-orange: #a78bfa;
+   --accent-orange: #c4b5fd;
+*/
+
+/*
+   🔴 أحمر - Red Theme
+   --primary-orange: #ef4444;
+   --dark-orange: #dc2626;
+   --light-orange: #f87171;
+   --accent-orange: #fca5a5;
+*/
+
+/*
+   🟡 أصفر/ذهبي - Gold Theme
+   --primary-orange: #f59e0b;
+   --dark-orange: #d97706;
+   --light-orange: #fbbf24;
+   --accent-orange: #fcd34d;
+*/
+
+/*
+   💗 وردي - Pink Theme
+   --primary-orange: #ec4899;
+   --dark-orange: #db2777;
+   --light-orange: #f472b6;
+   --accent-orange: #f9a8d4;
+*/
+
+/*
+   🔵 سماوي - Cyan Theme
+   --primary-orange: #06b6d4;
+   --dark-orange: #0891b2;
+   --light-orange: #22d3ee;
+   --accent-orange: #67e8f9;
+*/
+
+/*
+   🟠 برتقالي داكن - Dark Orange Theme
+   --primary-orange: #ea580c;
+   --dark-orange: #c2410c;
+   --light-orange: #fb923c;
+   --accent-orange: #fdba74;
+*/
+
+/*
+   ⚫ أبيض وأسود - Monochrome Theme
+   --primary-orange: #ffffff;
+   --dark-orange: #e5e5e5;
+   --light-orange: #f5f5f5;
+   --accent-orange: #d4d4d4;
+*/
+
+/* ===================================
+   مخططات ألوان متقدمة
+   Advanced Color Schemes
+   ===================================
+*/
+
+/*
+   🌊 Ocean Blue - أزرق المحيط
+   --primary-orange: #0ea5e9;
+   --dark-orange: #0284c7;
+   --light-orange: #38bdf8;
+   --accent-orange: #7dd3fc;
+*/
+
+/*
+   🌺 Tropical Sunset - غروب استوائي
+   --primary-orange: #fb7185;
+   --dark-orange: #f43f5e;
+   --light-orange: #fda4af;
+   --accent-orange: #fecdd3;
+*/
+
+/*
+   🍇 Royal Purple - بنفسجي ملكي
+   --primary-orange: #a855f7;
+   --dark-orange: #9333ea;
+   --light-orange: #c084fc;
+   --accent-orange: #d8b4fe;
+*/
+
+/*
+   🌲 Forest Green - أخضر الغابة
+   --primary-orange: #16a34a;
+   --dark-orange: #15803d;
+   --light-orange: #4ade80;
+   --accent-orange: #86efac;
+*/
+
+/*
+   🔥 Fire Red - أحمر ناري
+   --primary-orange: #f97316;
+   --dark-orange: #ea580c;
+   --light-orange: #fb923c;
+   --accent-orange: #fdba74;
+*/
+
+/*
+   💎 Diamond Blue - أزرق الماس
+   --primary-orange: #0891b2;
+   --dark-orange: #0e7490;
+   --light-orange: #06b6d4;
+   --accent-orange: #22d3ee;
+*/
+
+/*
+   🌸 Cherry Blossom - زهر الكرز
+   --primary-orange: #f472b6;
+   --dark-orange: #ec4899;
+   --light-orange: #f9a8d4;
+   --accent-orange: #fbcfe8;
+*/
+
+/*
+   ⚡ Electric Yellow - أصفر كهربائي
+   --primary-orange: #eab308;
+   --dark-orange: #ca8a04;
+   --light-orange: #facc15;
+   --accent-orange: #fde047;
+*/
+
+/* ===================================
+   مخططات خاصة بثيمات محددة
+   Gaming & Tech Themes
+   ===================================
+*/
+
+/*
+   🎮 Gaming Green (Razer Style)
+   --primary-orange: #00ff00;
+   --dark-orange: #00cc00;
+   --light-orange: #33ff33;
+   --accent-orange: #66ff66;
+*/
+
+/*
+   💻 Tech Blue (Modern Tech)
+   --primary-orange: #0066ff;
+   --dark-orange: #0052cc;
+   --light-orange: #3385ff;
+   --accent-orange: #66a3ff;
+*/
+
+/*
+   👾 Neon Purple (Cyberpunk)
+   --primary-orange: #ff00ff;
+   --dark-orange: #cc00cc;
+   --light-orange: #ff33ff;
+   --accent-orange: #ff66ff;
+*/
+
+/*
+   🔴 Gaming Red (Competitive)
+   --primary-orange: #ff0033;
+   --dark-orange: #cc0029;
+   --light-orange: #ff3355;
+   --accent-orange: #ff6680;
+*/
+
+/* ===================================
+   تخصيص الألوان الداكنة (اختياري)
+   Dark Colors Customization (Optional)
+   ===================================
+*/
+
+/*
+   إذا أردت تغيير ألوان الخلفية أيضاً:
+   
+   للثيم الفاتح (Light Theme):
+   --black: #ffffff;
+   --dark-bg: #f5f5f5;
+   --card-bg: #e5e5e5;
+   --medium-gray: #d4d4d4;
+   --light-gray: #c4c4c4;
+   --white: #000000;
+   --off-white: #1a1a1a;
+   --text-gray: #4a4a4a;
+   
+   للثيم الأزرق الداكن (Dark Blue Theme):
+   --black: #0a1929;
+   --dark-bg: #0d1b2a;
+   --card-bg: #1b263b;
+   --medium-gray: #415a77;
+   --light-gray: #778da9;
+*/
+
+/* ===================================
+   نصائح الاستخدام
+   Usage Tips
+   ===================================
+   
+   ✅ كيفية تغيير الألوان:
+   1. اختر مخطط ألوان من الأمثلة أعلاه
+   2. انسخ الأكواد الأربعة (primary, dark, light, accent)
+   3. الصقها في قسم "الألوان الأساسية" في الأعلى
+   4. احفظ الملف وأعد تحميل الصفحة
+   
+   ✅ لإنشاء مخطط خاص بك:
+   1. اختر اللون الأساسي الذي تريده
+   2. استخدم موقع مثل coolors.co لإنشاء تدرجات
+   3. ضع الألوان في المتغيرات
+   
+   ✅ اختبار الألوان:
+   - جرب ألوان مختلفة حتى تجد المناسب
+   - تأكد من التباين الجيد بين الألوان
+   - اختبر الموقع على شاشات مختلفة
+   
+   ===================================
+*/

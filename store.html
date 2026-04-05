@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المتجر - منطقةنيوم</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Changa:wght@500;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="website-color.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background:
+                radial-gradient(circle at 80% 10%, rgba(255, 255, 255, 0.08), transparent 40%),
+                radial-gradient(circle at 15% 90%, rgba(150, 150, 150, 0.05), transparent 35%),
+                var(--black);
+            color: var(--white);
+            min-height: 100vh;
+        }
+
+        .container {
+            width: min(1200px, 92%);
+            margin: 0 auto;
+        }
+
+        .top-bar {
+            position: sticky;
+            top: 0;
+            z-index: 30;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(14px);
+            background: rgba(10, 10, 10, 0.78);
+        }
+
+        .top-bar-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 74px;
+            gap: 14px;
+        }
+
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--white);
+            font-family: 'Changa', sans-serif;
+            font-weight: 700;
+            font-size: 22px;
+        }
+
+        .brand-badge {
+            width: 40px;
+            height: 40px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 10px 24px rgba(255, 255, 255, 0.1);
+            overflow: hidden;
+        }
+
+        .brand-badge img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .top-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .top-links a {
+            color: var(--text-gray);
+            text-decoration: none;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: 0.2s;
+        }
+
+        .top-links a i {
+            font-size: 14px;
+        }
+
+        .top-links a:hover,
+        .top-links a.active {
+            color: var(--primary-orange);
+        }
+
+        .hero {
+            padding: 60px 0 30px;
+        }
+
+        .hero-card {
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            background: linear-gradient(145deg, rgba(26, 26, 26, 0.9), rgba(14, 14, 14, 0.8));
+            border-radius: 26px;
+            padding: 36px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-card::before {
+            content: '';
+            position: absolute;
+            width: 280px;
+            height: 280px;
+            top: -120px;
+            left: -80px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.05);
+            filter: blur(14px);
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            color: var(--primary-orange);
+            font-weight: 700;
+            padding: 8px 14px;
+            border-radius: 999px;
+            margin-bottom: 18px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-family: 'Changa', sans-serif;
+            font-size: clamp(32px, 5vw, 56px);
+            line-height: 1.2;
+            margin-bottom: 12px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero p {
+            color: var(--text-gray);
+            font-size: 18px;
+            max-width: 720px;
+            margin-bottom: 24px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .btn {
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 12px;
+            padding: 12px 18px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-primary {
+            color: var(--black);
+            background: linear-gradient(135deg, var(--primary-orange), var(--dark-orange));
+            box-shadow: 0 12px 28px rgba(255, 255, 255, 0.1);
+        }
+
+        .btn-secondary {
+            color: var(--white);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .section-title {
+            margin: 42px 0 18px;
+            font-family: 'Changa', sans-serif;
+            font-size: clamp(26px, 3.2vw, 40px);
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 18px;
+        }
+
+        .product-card {
+            background: linear-gradient(160deg, rgba(26, 26, 26, 0.95), rgba(16, 16, 16, 0.92));
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 20px;
+            padding: 22px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .product-badge {
+            width: fit-content;
+            background: rgba(255, 255, 255, 0.16);
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            color: var(--primary-orange);
+            font-size: 13px;
+            font-weight: 700;
+            border-radius: 999px;
+            padding: 6px 12px;
+        }
+
+        .product-title {
+            font-family: 'Changa', sans-serif;
+            font-size: 27px;
+            line-height: 1.2;
+        }
+
+        .product-price {
+            font-size: 34px;
+            font-weight: 800;
+            color: var(--primary-orange);
+            display: flex;
+            align-items: baseline;
+            gap: 6px;
+        }
+
+        .product-price small {
+            color: var(--text-gray);
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .features {
+            list-style: none;
+            display: grid;
+            gap: 8px;
+            color: var(--off-white);
+        }
+
+        .features li {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 15px;
+        }
+
+        .features i {
+            color: var(--primary-orange);
+        }
+
+        .addons-grid {
+            margin-top: 14px;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+        }
+
+        .addon-item {
+            border: 1px solid rgba(0, 0, 0, 0.2);
+            background: rgba(37, 37, 37, 0.08);
+            border-radius: 14px;
+            padding: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .addon-item h4 {
+            font-size: 18px;
+            margin-bottom: 4px;
+        }
+
+        .addon-item p {
+            color: var(--text-gray);
+            font-size: 14px;
+        }
+
+        .addon-price {
+            color: var(--primary-orange);
+            font-weight: 800;
+            white-space: nowrap;
+        }
+
+        .notes {
+            margin-top: 34px;
+            padding: 20px;
+            border-radius: 16px;
+            border: 1px dashed rgba(43, 45, 46, 0.32);
+            background: rgba(0, 0, 0, 0.06);
+        }
+
+        .notes h3 {
+            margin-bottom: 10px;
+            font-size: 22px;
+            font-family: 'Changa', sans-serif;
+        }
+
+        .notes ul {
+            list-style: none;
+            display: grid;
+            gap: 8px;
+            color: var(--off-white);
+        }
+
+        .notes li {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+
+        .notes i {
+            color: var(--primary-orange);
+            margin-top: 3px;
+        }
+
+        .footer {
+            padding: 40px 0;
+            color: var(--text-gray);
+            text-align: center;
+        }
+
+        @media (max-width: 980px) {
+            .cards-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 720px) {
+            .top-bar-content {
+                min-height: auto;
+                padding: 10px 0;
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .brand {
+                font-size: 18px;
+            }
+
+            .top-links {
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+
+            .top-links a {
+                font-size: 14px;
+            }
+
+            .hero {
+                padding-top: 32px;
+            }
+
+            .hero-card {
+                padding: 24px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .cards-grid,
+            .addons-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="top-bar">
+        <div class="container top-bar-content">
+            <a href="website.html" class="brand">
+                <span class="brand-badge"><img src="logo.png" alt="Logo"></span>
+                Sniep Fight
+            </a>
+            <nav class="top-links">
+                <a href="website.html"><i class="fas fa-house"></i> الرئيسية</a>
+                <a href="rules.html"><i class="fas fa-gavel"></i> القوانين</a>
+                <a href="store.html" class="active"><i class="fas fa-cart-shopping"></i> المتجر</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div class="hero-card">
+                <span class="hero-badge">
+                    <i class="fas fa-bolt"></i>
+                    شراء فوري وآمن
+                </span>
+                <h1>متجر Sniep Fight</h1>
+                <p>
+                    اختر الباقة المناسبة لك وابدأ تجربتك داخل السيرفر بمزايا حصرية.
+                    بعد الشراء افتح تذكرة في الديسكورد وارسل إثبات الدفع + Steam Name.
+                </p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="https://discord.gg/s0f" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-discord"></i>
+                        فتح تذكرة شراء
+                    </a>
+                    <a class="btn btn-secondary" href="website.html">
+                        <i class="fas fa-arrow-right"></i>
+                        الرجوع للرئيسية
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">الباقات الرئيسية</h2>
+            <div class="cards-grid">
+                <article class="product-card">
+                    <span class="product-badge">Starter</span>
+                    <h3 class="product-title">VIP Bronze</h3>
+                    <div class="product-price">25 <small>ريال</small></div>
+                    <ul class="features">
+                        <li><i class="fas fa-check-circle"></i> كاش بداية إضافي</li>
+                        <li><i class="fas fa-check-circle"></i> سيارة مبتدئ مميزة</li>
+                        <li><i class="fas fa-check-circle"></i> أولوية دخول بسيطة</li>
+                    </ul>
+                    <a class="btn btn-primary" href="https://discord.gg/s0f" target="_blank" rel="noopener noreferrer">
+                        <i class="fas fa-cart-plus"></i>
+                        شراء الآن
+                    </a>
+                </article>
+
+                <article class="product-card">
+                    <span class="product-badge">Popular</span>
+                    <h3 class="product-title">VIP Silver</h3>
+                    <div class="product-price">45 <small>ريال</small></div>
+                    <ul class="features">
+                        <li><i class="fas fa-check-circle"></i> كاش أكبر داخل السيرفر</li>
+                        <li><i class="fas fa-check-circle"></i> 2 سيارات حصرية</li>
+                        <li><i class="fas fa-check-circle"></i> رتبة VIP + مميزات إضافية</li>
+                    </ul>
+                    <a class="btn btn-primary" href="https://discord.gg/s0f" target="_blank" rel="noopener noreferrer">
+                        <i class="fas fa-cart-plus"></i>
+                        شراء الآن
+                    </a>
+                </article>
+
+                <article class="product-card">
+                    <span class="product-badge">Best Value</span>
+                    <h3 class="product-title">VIP Gold</h3>
+                    <div class="product-price">80 <small>ريال</small></div>
+                    <ul class="features">
+                        <li><i class="fas fa-check-circle"></i> كاش مرتفع + راتب أفضل</li>
+                        <li><i class="fas fa-check-circle"></i> 4 سيارات نادرة</li>
+                        <li><i class="fas fa-check-circle"></i> أولوية دخول عالية ودعم أسرع</li>
+                    </ul>
+                    <a class="btn btn-primary" href="https://discord.gg/s0f" target="_blank" rel="noopener noreferrer">
+                        <i class="fas fa-cart-plus"></i>
+                        شراء الآن
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">إضافات سريعة</h2>
+            <div class="addons-grid">
+                <article class="addon-item">
+                    <div>
+                        <h4>سيارة خاصة</h4>
+                        <p>اختيار سيارة من قائمة السيارات الخاصة</p>
+                    </div>
+                    <span class="addon-price">30 ريال</span>
+                </article>
+
+                <article class="addon-item">
+                    <div>
+                        <h4>منزل فاخر</h4>
+                        <p>منزل جاهز بموقع مميز داخل الخريطة</p>
+                    </div>
+                    <span class="addon-price">40 ريال</span>
+                </article>
+
+                <article class="addon-item">
+                    <div>
+                        <h4>تغيير الاسم</h4>
+                        <p>تعديل كامل على هوية الشخصية</p>
+                    </div>
+                    <span class="addon-price">10 ريال</span>
+                </article>
+
+                <article class="addon-item">
+                    <div>
+                        <h4>حزمة أسلحة RP</h4>
+                        <p>عدة أسلحة متوازنة لبداية قوية</p>
+                    </div>
+                    <span class="addon-price">20 ريال</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="notes">
+            <h3>معلومات مهمة قبل الشراء</h3>
+            <ul>
+                <li><i class="fas fa-info-circle"></i> مدة التسليم غالبا من 5 إلى 30 دقيقة حسب ضغط التذاكر.</li>
+                <li><i class="fas fa-info-circle"></i> جميع المشتريات رقمية ولا يوجد استرجاع بعد التسليم.</li>
+                <li><i class="fas fa-info-circle"></i> أي محاولة احتيال أو استرجاع بنكي تعرض الحساب للحظر الدائم.</li>
+                <li><i class="fas fa-info-circle"></i> طرق الدفع المتاحة: تحويل بنكي / STC Pay / بطاقات.</li>
+            </ul>
+        </section>
+
+        <div class="footer">
+            &copy; 2026 منطقةنيوم - جميع الحقوق محفوظة
+        </div>
+    </main>
+</body>
+</html>
